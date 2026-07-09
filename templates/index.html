@@ -6,6 +6,7 @@
     <title>SmartAttend | AI Powered Attendance System</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
     <link rel="icon" type="image/png" href="{{ url_for('static', filename='img/logo_final.png') }}">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
 </head>
 <body>
@@ -48,7 +49,7 @@
                 <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 24 24" height="20px" width="20px" xmlns="http://www.w3.org/2000/svg"><path fill="none" d="M0 0h24v24H0z"></path><path d="M6 6v2h8.59L5 17.59 6.41 19 16 9.41V18h2V6z"></path></svg>
             </a>
 
-            <a href="journey" class="link-action">Explore Journey</a>
+            <a href="#journey" class="link-action">Explore Journey</a>
         </div>
 
         <div class="floating-card card-left">
@@ -95,6 +96,94 @@
         </div>
     </section>
 
+
+    <section id="journey" class="teacher-flow">
+        <div class="flow-container">
+            <div class="section-tag" style="text-align:center; margin-bottom:40px; display: block;">-- Workflow --</div>
+            <h2 style="text-align: center; font-size: 3.5rem; margin-bottom: 80px;">The Teacher's Journey</h2>
+            
+            <div class="flow-step">
+                <div class="flow-content">
+                    <div class="step-badge">STEP 01</div>
+                    <h3>Secure Login</h3>
+                    <p>
+                        Start your session with our high-security authentication portal. Your data is encrypted and synced across all
+                    </p>
+                </div>
+                <div class="flow-image">
+                    <img src="{{ url_for('static', filename='img/demo/teacher-login.png') }}" alt="Teacher login screen">
+                </div>
+            </div>
+
+            <div class="flow-step">
+                <div class="flow-content">
+                    <div class="step-badge">STEP 02</div>
+                    <h3>Interactive Dashboard</h3>
+                    <p>
+                        Manage all your subjects, attendance logs and student rosters from a single, beautiful unified stream.
+                    </p>
+                </div>
+                <div class="flow-image">
+                    <img src="{{ url_for('static', filename='img/demo/teacher-manage-subjects.png') }}" alt="Teacher dashboard">
+                </div>
+            </div>
+
+            <div class="flow-step">
+                <div class="flow-content">
+                    <div class="step-badge">STEP 03</div>
+                    <h3>Course Management</h3>
+                    <p>
+                        Creating a new subject is a breeze. Just name it, and SmartAttend generates everything you need to start tracking.
+                    </p>
+                </div>
+                <div class="flow-image">
+                    <img src="{{ url_for('static', filename='img/demo/teacher-share-subject.png') }}" alt="Teacher subject flow">
+                </div>
+            </div>
+
+            <div class="flow-step">
+                <div class="flow-content">
+                    <div class="step-badge">STEP 04</div>
+                    <h3>Face ID Attendance</h3>
+                    <p>
+                        Use high-speed computer vision to scan the entire room. Our AI identifies every student from a single class photo in milliseconds.
+                    </p>
+                </div>
+                <div class="flow-image">
+                    <img src="{{ url_for('static', filename='img/demo/teacher-take-attendance-2.png') }}" alt="Take attendance flow">
+                </div>
+            </div>
+
+            <div class="flow-step">
+                <div class="flow-content">
+                    <div class="step-badge">STEP 05</div>
+                    <h3>Voice ID Attendance</h3>
+                    <p>
+                        Switch to voice made for a futuristic roll-call. Students speak sequentially, and our AI matches their unique voice signatures.
+                    </p>
+                </div>
+                <div class="flow-image">
+                    <img src="{{ url_for('static', filename='img/demo/teacher-voice-attendance-2.png') }}" alt="Voice attendance flow">
+                </div>
+            </div>
+
+            <div class="flow-step">
+                <div class="flow-content">
+                    <div class="step-badge">STEP 06</div>
+                    <h3>Actionable Records</h3>
+                    <p>
+                        Review and manage historical logs. View confidence scores, download CSV reports and track long-term attendance records.
+                    </p>
+                </div>
+                <div class="flow-image">
+                    <img src="{{ url_for('static', filename='img/demo/teacher-attendance-records.png') }}" alt="Attendance Records">
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
     <section id="tech" class="tech-stack">
         <div class="section-tag">--Our Backend--</div>
         <h2>Advanced Tech Stack</h2>
@@ -139,6 +228,56 @@
         </div>
 
     </section>
+
+
+    <section id="student-journey" class="teacher-flow">
+        <div class="flow-container">
+            <div class="section-tag" style="text-align:center; margin-bottom:40px; display: block;">-- Workflow --</div>
+            <h2 style="text-align: center; font-size: 3.5rem; margin-bottom: 80px;">The Student's Journey</h2>
+            
+            <div class="flow-step">
+                <div class="flow-content">
+                    <div class="step-badge">PHASE 01</div>
+                    <h3>Instant Enrollment</h3>
+                    <p>
+                        Students join courses in seconds using unique QR codes or course links provided by their teachers. No tedious sign-up forms.
+                    </p>
+                </div>
+                <div class="flow-image">
+                    <img src="{{ url_for('static', filename='img/demo/student-login.png') }}" alt="Student login screen">
+                </div>
+            </div>
+
+            <div class="flow-step">
+                <div class="flow-content">
+                    <div class="step-badge">PHASE 02</div>
+                    <h3>Biometric Registration</h3>
+                    <p>
+                        Students register their FaceID and VoiceID once. Our AI securely stores these biometrics for all future class sessions.
+                    </p>
+                </div>
+                <div class="flow-image">
+                    <img src="{{ url_for('static', filename='img/demo/student-register.png') }}" alt="Student Register">
+                </div>
+            </div>
+
+            <div class="flow-step">
+                <div class="flow-content">
+                    <div class="step-badge">PHASE 03</div>
+                    <h3>Personal Dashboard</h3>
+                    <p>
+                        A unified view for students to track their attendance percentage across all subjects and receive real-time updates.
+                    </p>
+                </div>
+                <div class="flow-image">
+                    <img src="{{ url_for('static', filename='img/demo/student-manage-subjects.png') }}" alt="Student Dashboard">
+                </div>
+            </div>
+
+
+        </div>
+    </section>
+
 
     <section class="blue-section">
         <h2>Ready to upgrade your classroom?</h2>
